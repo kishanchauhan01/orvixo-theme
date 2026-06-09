@@ -1,0 +1,27 @@
+{
+  "name": "orvixo-night",
+  "displayName": "orvixo Night",
+  "description": "The only pure dark theme",
+  "version": "0.0.1",
+  "publisher": "kishanchauhan",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kishanchauhan01/orvixo-theme"
+  },
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Orvixo Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Orvixo Night-color-theme.json"
+      }
+    ]
+  }
+}
